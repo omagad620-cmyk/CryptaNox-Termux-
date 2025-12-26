@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "CryptaNox"
+echo "CryptaNox installer"
